@@ -1,0 +1,8 @@
+{
+    "Speed forward": 27,
+    "Corner Speed inner wheels": -30,
+    "Corner Speed outer wheels": 30,
+
+    "Sensor over black": 1,
+    "Cycle time": 0.05
+}
